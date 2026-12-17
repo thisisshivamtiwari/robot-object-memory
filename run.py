@@ -114,7 +114,7 @@ def report():
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     fig, axes = plt.subplots(1, 2, figsize=(11, 3.8), dpi=150, sharey=True)
-    for ax, s in zip(axes, ("perfect detector", MAIN)):
+    for ax, s in zip(axes, (MAIN, "30% in runs, pose 5 cm / 1.5 deg")):
         left = np.zeros(len(names))
         for key, col, lab in (("right", "#3d7a5a", "right"), ("dont_know", "#d9d4c7", "don't know"), ("wrong", "#c8452f", "wrong place")):
             v = np.array([out[s][n][key] for n in names])
