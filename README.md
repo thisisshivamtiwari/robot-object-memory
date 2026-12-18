@@ -53,6 +53,9 @@ uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python -r requi
 - Every object is unique, so there is no "which of the two mugs is this?" problem.
 - Pose error is drawn fresh for every frame. Real drift is slow and consistent, which may be harder or easier.
 - One room, one patrol path, tables only. Answers are scored by table, not by exact position.
+- "Don't know" and "it's gone" are one answer in the code (`GONE`, no stored position). The "don't know" column counts
+  checks where a memory gave no position while the object was on a table, whether it had never seen it or had decided it
+  was gone. The robot cannot say "I am unsure". (Added 18 Dec 2026; no number changed.)
 
 ## Next
 
